@@ -180,4 +180,3 @@ st.info(
     "Predictions may be incorrect. "
     "Unrelated requests may still receive a category."
 )
-
