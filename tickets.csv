@@ -1,0 +1,91 @@
+request,category
+"My computer takes several minutes to start up",Technology
+"My laptop keeps freezing when I open multiple programs",Technology
+"The screen on my computer randomly goes black",Technology
+"My desktop keeps restarting without warning",Technology
+"My computer has been running much slower than usual",Technology
+"My keyboard randomly stops responding while typing",Technology
+"My laptop gets very hot during normal use",Technology
+"My computer crashes whenever I open a certain application",Technology
+"My monitor is not displaying anything even though the computer is on",Technology
+"My mouse keeps disconnecting from my computer",Technology
+"My computer makes unusual noises while running",Technology
+"My laptop battery drains unusually fast",Technology
+"My computer takes too long to load websites",Technology
+"My desktop shuts down randomly while I am working",Technology
+"My computer screen keeps flickering",Technology
+"My laptop freezes whenever I try to save a large file",Technology
+"My computer is not recognizing my USB devices",Technology
+"My operating system keeps crashing during startup",Technology
+"My computer fan runs loudly even when I am not using programs",Technology
+"My laptop becomes unresponsive after being on for a few hours",Technology
+"My computer keeps showing unexpected error messages",Technology
+"My desktop is extremely slow after installing a software update",Technology
+"My laptop will not connect to my external monitor",Technology
+"My computer randomly loses its display signal",Technology
+"My device takes forever to open basic applications",Technology
+"My computer shuts down whenever I run demanding programs",Technology
+"My laptop touchpad stops working occasionally",Technology
+"My computer keeps getting stuck on the loading screen",Technology
+"My desktop performance drops whenever several programs are open",Technology
+"My laptop screen goes blank after waking it from sleep mode",Technology
+"I was charged twice for the same monthly subscription",Billing
+"My latest invoice shows an amount higher than expected",Billing
+"I would like a refund for a payment made by mistake",Billing
+"My monthly subscription payment was declined even though I submitted it",Billing
+"I was charged for a service I already canceled",Billing
+"My invoice is missing the discount I was promised",Billing
+"I need a copy of my most recent payment receipt",Billing
+"My account was charged an unexpected service fee",Billing
+"I paid my invoice but the payment is still showing as unpaid",Billing
+"My refund has not appeared after the transaction was reversed",Billing
+"I was billed for an entire year instead of one month",Billing
+"My subscription renewal cost more than the previous billing period",Billing
+"I need clarification about the taxes listed on my invoice",Billing
+"My payment was processed twice after the checkout page froze",Billing
+"I received an invoice for a service I never purchased",Billing
+"My promotional credit was not applied to my latest bill",Billing
+"I need to change the payment method for future invoices",Billing
+"My refund request was approved but I have not received the money",Billing
+"The total on my invoice does not match the advertised price",Billing
+"I was charged a cancellation fee that I was not expecting",Billing
+"My automatic subscription payment was taken earlier than scheduled",Billing
+"I need an itemized breakdown of the charges on my invoice",Billing
+"My payment appears on my bank statement but not on my billing history",Billing
+"I was charged for an additional subscription I did not intend to purchase",Billing
+"My account balance still shows an outstanding amount after payment",Billing
+"I need to request a refund for an accidental purchase",Billing
+"My invoice contains a duplicate charge for the same service",Billing
+"The payment confirmation shows a different amount than my invoice",Billing
+"My subscription discount expired earlier than the stated date",Billing
+"I received a billing statement with incorrect service charges",Billing
+"I forgot my password and cannot sign in to my account",Account Access
+"My account keeps rejecting my correct login credentials",Account Access
+"I am not receiving the password reset email",Account Access
+"My account was locked after several unsuccessful login attempts",Account Access
+"I need help recovering access to my old account",Account Access
+"The verification code is not working when I try to sign in",Account Access
+"I cannot remember which email address I used to register",Account Access
+"My account recovery link has expired",Account Access
+"I am being redirected to the login page every time I sign in",Account Access
+"My two-step verification is preventing me from accessing my account",Account Access
+"I changed my password but the new one is not being accepted",Account Access
+"I cannot access my account after switching to a new phone",Account Access
+"My username is not being recognized on the login page",Account Access
+"I am stuck in a sign-in loop and cannot reach my dashboard",Account Access
+"My account recovery request has been pending for several days",Account Access
+"I no longer have access to the email used for account verification",Account Access
+"The login page says my account does not exist",Account Access
+"I cannot complete the identity verification process to recover my account",Account Access
+"My temporary password is not working",Account Access
+"I keep getting signed out immediately after logging in",Account Access
+"My account is asking for a security code I cannot access",Account Access
+"I accidentally disabled my account and need help restoring access",Account Access
+"The password reset page keeps returning an error",Account Access
+"I cannot sign in because my account is temporarily restricted",Account Access
+"My saved login information is no longer being accepted",Account Access
+"I need to recover my account after forgetting my username",Account Access
+"The authentication app is not generating an accepted verification code",Account Access
+"I cannot access my profile after completing the sign-in process",Account Access
+"My account recovery email is being sent to an outdated address",Account Access
+"I am unable to create a new password through the recovery page",Account Access
